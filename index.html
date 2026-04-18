@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rabail Syed — UI/UX Designer & Front-End Developer</title>
+  <meta name="description"
+    content="Rabail Syed is a UI/UX Designer and Front-End Developer crafting luminous digital experiences that merge high-end editorial design with functional precision." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════ CURSOR GLOW ═══════════════════ -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ═══════════════════ NAV ═══════════════════ -->
+  <nav class="nav" id="mainNav">
+    <a href="#home" class="nav-logo">RABAIL SYED<span class="logo-dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" id="hireMeBtn">Hire Me</button>
+    <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════ HERO SECTION ═══════════════════ -->
+  <section class="hero" id="home">
+
+    <!-- Animated background orbs -->
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-lines"></div>
+      <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+    </div>
+
+    <!-- Floating tag -->
+    <div class="hero-tag reveal-up" data-delay="0">
+      <span class="tag-dot"></span>
+      <span>Available for Hire</span>
+    </div>
+
+    <!-- Main headline -->
+    <div class="hero-content">
+      <div class="hero-headline-wrap">
+        <h1 class="hero-headline">
+          <span class="line-reveal" data-delay="100">Crafting the</span>
+          <span class="line-reveal" data-delay="200">
+            <span class="gradient-text" id="typewriter-text">Synthetic Ether</span><span
+              class="typewriter-cursor">|</span>
+          </span>
+        </h1>
+        <p class="hero-sub reveal-up" data-delay="400">
+          UI/UX Designer &amp; Front-End Developer — merging<br />
+          abstract aesthetics with robust functional code.
+        </p>
+      </div>
+
+      <!-- CTA buttons -->
+      <div class="hero-ctas reveal-up" data-delay="600">
+        <a href="#projects" class="btn-primary" id="hero-view-work">
+          <span>View My Work</span>
+          <span class="material-icons-round">arrow_forward</span>
+        </a>
+        <a href="#contact" class="btn-ghost" id="hero-contact">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+
+      <!-- Stats row -->
+      <div class="hero-stats reveal-up" data-delay="800">
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="20">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Projects Shipped</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">Companies Served</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating role cards -->
+    <div class="hero-cards">
+      <div class="role-card reveal-right" data-delay="500">
+        <span class="material-icons-round">design_services</span>
+        <div>
+          <p class="role-title">UI/UX Designer</p>
+          <a href="https://firnas.tech/" target="_blank" rel="noopener" class="role-sub">Firnas.tech</a>
+        </div>
+      </div>
+      <div class="role-card reveal-right" data-delay="650">
+        <span class="material-icons-round">code</span>
+        <div>
+          <p class="role-title">Front-End Dev</p>
+          <a href="https://www.codealpha.tech/" target="_blank" rel="noopener" class="role-sub">CodeAlpha</a>
+        </div>
+      </div>
+      <div class="role-card reveal-right" data-delay="800">
+        <span class="material-icons-round">palette</span>
+        <div>
+          <p class="role-title">Graphic Designer</p>
+          <a href="#" target="_blank" rel="noopener" class="role-sub">B-Logic Solutions</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator reveal-up" data-delay="1000">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT SECTION ═══════════════════ -->
+  <section class="section about-section" id="about">
+    <div class="section-inner">
+
+      <div class="section-label reveal-up">
+        <span class="label-tag">01 — About</span>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: headline + bio -->
+        <div class="about-left">
+          <h2 class="section-headline reveal-up" data-delay="100">
+            The<br /><span class="gradient-text">Architect.</span>
+          </h2>
+          <p class="about-bio reveal-up" data-delay="200">
+            Exploring the intersection of high-fidelity aesthetics and rigorous engineering.
+            I craft luminous digital experiences that transcend traditional boundaries — focused on minimal luxury and
+            functional elegance.
+          </p>
+          <p class="about-bio reveal-up" data-delay="300">
+            Bridging the gap between <strong>Design</strong> &amp; <strong>Code</strong> — every pixel intentional,
+            every interaction meaningful.
+          </p>
+
+          <!-- Journey timeline -->
+          <div class="journey reveal-up" data-delay="400">
+            <h3 class="journey-title">Journey</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <p class="tl-role">UI/UX Design Intern</p>
+                  <a href="https://mobilinkbank.com/" target="_blank" rel="noopener" class="tl-org">Mobilink
+                    Microfinance Bank</a>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <p class="tl-role">UI/UX Designer</p>
+                  <a href="https://hexsoftwares.com/" target="_blank" rel="noopener" class="tl-org">Hex Softwares</a>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <p class="tl-role">UX Engineering Intern</p>
+                  <a href="https://firnas.tech/" target="_blank" rel="noopener" class="tl-org">Firnas.tech</a>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <p class="tl-role">BS Computer Science</p>
+                  <p class="tl-org">COMSATS University</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <p class="tl-role">FSc Pre-Engineering</p>
+                  <p class="tl-org">Jinnah College</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: skills bento grid & Profile -->
+        <div class="about-right reveal-right" data-delay="200">
+          <div class="profile-container">
+            <div class="profile-glow"></div>
+            <img src="profile.png" alt="Rabail Syed" class="profile-img" onerror="this.style.display='none'" />
+          </div>
+          <div class="bento-grid">
+            <div class="bento-card bento-large">
+              <span class="material-icons-round bento-icon">design_services</span>
+              <h4>UI/UX Design</h4>
+              <p>Figma · Prototyping · Design Systems · User Research</p>
+            </div>
+            <div class="bento-card">
+              <span class="material-icons-round bento-icon">code</span>
+              <h4>Development</h4>
+              <p>HTML · CSS · JavaScript · React</p>
+            </div>
+            <div class="bento-card">
+              <span class="material-icons-round bento-icon">palette</span>
+              <h4>Graphic Design</h4>
+              <p>Brand Identity · Social Media · Visual Campaigns</p>
+            </div>
+            <div class="bento-card bento-wide">
+              <span class="material-icons-round bento-icon">psychology</span>
+              <h4>Design Philosophy</h4>
+              <p>Minimal Luxury · Functional Elegance · Editorial Aesthetics · Immersive Experiences</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ EXPERIENCE SECTION ═══════════════════ -->
+  <section class="section experience-section" id="experience">
+    <div class="section-inner">
+
+      <div class="section-label reveal-up">
+        <span class="label-tag">02 — Experience</span>
+      </div>
+
+      <h2 class="section-headline reveal-up" data-delay="100">
+        Career <span class="gradient-text">Trajectory</span>
+      </h2>
+      <p class="section-sub reveal-up" data-delay="150">A chronological mapping of professional engagements and
+        technical certifications across the digital ether.</p>
+
+      <!-- Experience cards -->
+      <div class="exp-grid">
+
+        <div class="exp-card reveal-up" data-delay="150">
+          <div class="exp-header">
+            <div class="exp-icon">
+              <span class="material-icons-round">design_services</span>
+            </div>
+            <div>
+              <p class="exp-title">UI/UX Designer</p>
+              <a href="https://mobilinkbank.com/" target="_blank" rel="noopener" class="exp-company">Mobilink
+                Microfinance Bank</a>
+            </div>
+            <div class="exp-badge">Internship</div>
+          </div>
+          <ul class="exp-list">
+            <li><span class="material-icons-round">check_circle</span> Designed user-centric interfaces for financial
+              products.</li>
+            <li><span class="material-icons-round">check_circle</span> Improved usability through user research and
+              prototyping.</li>
+          </ul>
+        </div>
+
+        <div class="exp-card reveal-up" data-delay="175">
+          <div class="exp-header">
+            <div class="exp-icon">
+              <span class="material-icons-round">design_services</span>
+            </div>
+            <div>
+              <p class="exp-title">UI/UX Designer</p>
+              <a href="https://hexsoftwares.com/" target="_blank" rel="noopener" class="exp-company">Hex Softwares</a>
+            </div>
+            <div class="exp-badge">Remote</div>
+          </div>
+          <ul class="exp-list">
+            <li><span class="material-icons-round">check_circle</span> Collaborated with international teams on digital
+              platforms.</li>
+            <li><span class="material-icons-round">check_circle</span> Developed comprehensive design systems and
+              wireframes.</li>
+          </ul>
+        </div>
+
+        <div class="exp-card reveal-up" data-delay="200">
+          <div class="exp-header">
+            <div class="exp-icon">
+              <span class="material-icons-round">design_services</span>
+            </div>
+            <div>
+              <p class="exp-title">UI/UX Designer</p>
+              <a href="https://firnas.tech/" target="_blank" rel="noopener" class="exp-company">Firnas.tech</a>
+            </div>
+            <div class="exp-badge">Internship</div>
+          </div>
+          <ul class="exp-list">
+            <li><span class="material-icons-round">check_circle</span> Architecting intuitive Web &amp; Mobile
+              interfaces.</li>
+            <li><span class="material-icons-round">check_circle</span> Developing high-fidelity wireframes and
+              interactive prototypes.</li>
+            <li><span class="material-icons-round">check_circle</span> Designing immersive experiences with complex
+              component systems.</li>
+          </ul>
+        </div>
+
+        <div class="exp-card reveal-up" data-delay="300">
+          <div class="exp-header">
+            <div class="exp-icon">
+              <span class="material-icons-round">terminal</span>
+            </div>
+            <div>
+              <p class="exp-title">Front-End Developer</p>
+              <a href="https://www.codealpha.tech/" target="_blank" rel="noopener" class="exp-company">CodeAlpha</a>
+            </div>
+            <div class="exp-badge">Internship</div>
+          </div>
+          <ul class="exp-list">
+            <li><span class="material-icons-round">check_circle</span> Building responsive, performant websites.</li>
+            <li><span class="material-icons-round">check_circle</span> Executing seamless design-to-code translations.
+            </li>
+            <li><span class="material-icons-round">check_circle</span> Translating complex concepts into modern web
+              applications.</li>
+          </ul>
+        </div>
+
+        <div class="exp-card reveal-up" data-delay="400">
+          <div class="exp-header">
+            <div class="exp-icon">
+              <span class="material-icons-round">palette</span>
+            </div>
+            <div>
+              <p class="exp-title">Graphic Designer</p>
+              <a href="#" target="_blank" rel="noopener" class="exp-company">B-Logic Solutions</a>
+            </div>
+            <div class="exp-badge">Full-time</div>
+          </div>
+          <ul class="exp-list">
+            <li><span class="material-icons-round">check_circle</span> Crafted compelling social media campaigns.</li>
+            <li><span class="material-icons-round">check_circle</span> Designed cohesive brand identities.</li>
+            <li><span class="material-icons-round">check_circle</span> Drove visual engagement across digital platforms.
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Certifications -->
+      <div class="certs-section reveal-up" data-delay="500">
+        <h3 class="certs-title">Verified Credentials</h3>
+        <div class="certs-grid">
+          <div class="cert-card">
+            <span class="material-icons-round">workspace_premium</span>
+            <div>
+              <p class="cert-name">Prompt Engineering in Copilot</p>
+              <p class="cert-issuer">Microsoft SkillUp</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <span class="material-icons-round">workspace_premium</span>
+            <div>
+              <p class="cert-name">Advanced UI/UX Architecture</p>
+              <p class="cert-issuer">Firnas.tech Internship</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <span class="material-icons-round">workspace_premium</span>
+            <div>
+              <p class="cert-name">Front-End Engineering Masterclass</p>
+              <p class="cert-issuer">CodeAlpha Internship</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PROJECTS SECTION ═══════════════════ -->
+  <section class="section projects-section" id="projects">
+    <div class="section-inner">
+
+      <div class="section-label reveal-up">
+        <span class="label-tag">03 — Selected Works</span>
+      </div>
+
+      <h2 class="section-headline reveal-up" data-delay="100">
+        A curated collection of <span class="gradient-text">digital experiences</span>
+      </h2>
+      <p class="section-sub reveal-up" data-delay="150">Blending high-end editorial design with functional precision.
+      </p>
+
+      <!-- Projects grid -->
+      <div class="projects-grid">
+
+        <div class="proj-card proj-featured reveal-up" data-delay="200" id="proj-guluna">
+          <div class="proj-bg proj-bg-1"></div>
+          <div class="proj-content">
+            <div class="proj-tags">
+              <span class="proj-tag">Ecommerce</span>
+              <span class="proj-tag">3D Design</span>
+              <span class="proj-tag">UI/UX</span>
+            </div>
+            <h3 class="proj-title">GULUNA</h3>
+            <p class="proj-desc">Ecommerce Web Design featuring a 3D depth-field mockup with immersive product
+              presentation.</p>
+            <a href="#" class="proj-link" aria-label="View GULUNA project">
+              <span class="material-icons-round">north_east</span>
+            </a>
+          </div>
+          <div class="proj-number">01</div>
+        </div>
+
+        <div class="proj-card reveal-up" data-delay="300" id="proj-devkit">
+          <div class="proj-bg proj-bg-2"></div>
+          <div class="proj-content">
+            <div class="proj-tags">
+              <span class="proj-tag">Vanilla JS</span>
+              <span class="proj-tag">Components</span>
+            </div>
+            <h3 class="proj-title">DEVELOPER TOOLKIT</h3>
+            <p class="proj-desc">Live previews of Calculator, Gallery, and Portfolio components built with vanilla web
+              technologies.</p>
+            <a href="#" class="proj-link" aria-label="View Developer Toolkit project">
+              <span class="material-icons-round">north_east</span>
+            </a>
+          </div>
+          <div class="proj-number">02</div>
+        </div>
+
+        <div class="proj-card reveal-up" data-delay="400" id="proj-peoplehub">
+          <div class="proj-bg proj-bg-3"></div>
+          <div class="proj-content">
+            <div class="proj-tags">
+              <span class="proj-tag">Dashboard</span>
+              <span class="proj-tag">UX</span>
+            </div>
+            <h3 class="proj-title">PEOPLE HUB</h3>
+            <p class="proj-desc">Clean professional Dashboard portal design focusing on usability and clarity.</p>
+            <a href="#" class="proj-link" aria-label="View People Hub project">
+              <span class="material-icons-round">north_east</span>
+            </a>
+          </div>
+          <div class="proj-number">03</div>
+        </div>
+
+        <div class="proj-card proj-featured-right reveal-up" data-delay="500" id="proj-ideia">
+          <div class="proj-bg proj-bg-4"></div>
+          <div class="proj-content">
+            <div class="proj-tags">
+              <span class="proj-tag">Multi-Layer</span>
+              <span class="proj-tag">App Design</span>
+              <span class="proj-tag">Interactive</span>
+            </div>
+            <h3 class="proj-title">IDEIA</h3>
+            <p class="proj-desc">Multi-layered exploration containing Songs App, MindEase App, and interactive
+              components.</p>
+            <a href="#" class="proj-link" aria-label="View IDEIA project">
+              <span class="material-icons-round">north_east</span>
+            </a>
+          </div>
+          <div class="proj-number">04</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT SECTION ═══════════════════ -->
+  <section class="section contact-section" id="contact">
+    <div class="contact-bg-orb"></div>
+    <div class="section-inner">
+
+      <div class="section-label reveal-up">
+        <span class="label-tag">04 — Contact</span>
+      </div>
+
+      <h2 class="contact-headline reveal-up" data-delay="100">
+        Let's Build<br /><span class="gradient-text">The Future.</span>
+      </h2>
+      <p class="contact-sub reveal-up" data-delay="200">Establish Connection / Initiate Sequence</p>
+
+      <div class="contact-grid">
+
+        <!-- Contact info -->
+        <div class="contact-info reveal-up" data-delay="300">
+          <div class="contact-item" id="contact-email">
+            <div class="contact-icon">
+              <span class="material-icons-round">mail</span>
+            </div>
+            <div>
+              <p class="contact-label">The Comet / Comm</p>
+              <a href="mailto:rabailsyed75@gmail.com" class="contact-value">rabailsyed75@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-linkedin">
+            <div class="contact-icon">
+              <span class="material-icons-round">hub</span>
+            </div>
+            <div>
+              <p class="contact-label">The Satellite / Network</p>
+              <a href="https://linkedin.com/in/rabail-syed-78735534b" target="_blank" rel="noopener"
+                class="contact-value">/in/rabail-syed-78735534b</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-instagram">
+            <div class="contact-icon">
+              <span class="material-icons-round">photo_camera</span>
+            </div>
+            <div>
+              <p class="contact-label">The Pulsar / Visual</p>
+              <a href="https://instagram.com/rabelsyed__" target="_blank" rel="noopener"
+                class="contact-value">@rabelsyed__</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-phone">
+            <div class="contact-icon">
+              <span class="material-icons-round">call</span>
+            </div>
+            <div>
+              <p class="contact-label">The Core / Direct Link</p>
+              <a href="tel:03362324576" class="contact-value">03362324576</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="contact-form-wrap reveal-right" data-delay="400">
+          <form class="contact-form" id="contactForm" novalidate>
+            <input type="hidden" name="access_key" value="03cc9fa7-5ee7-4d54-a99c-08da714e3aef">
+            <div class="form-group">
+              <label for="cf-name">Your Name</label>
+              <input type="text" id="cf-name" name="name" placeholder="Rabail Syed" autocomplete="name" required />
+              <div class="input-glow"></div>
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email Address</label>
+              <input type="email" id="cf-email" name="email" placeholder="hello@example.com" autocomplete="email"
+                required />
+              <div class="input-glow"></div>
+            </div>
+            <div class="form-group">
+              <label for="cf-subject">Subject</label>
+              <input type="text" id="cf-subject" name="subject" placeholder="Let's collaborate..." />
+              <div class="input-glow"></div>
+            </div>
+            <div class="form-group">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about your project..."
+                required></textarea>
+              <div class="input-glow"></div>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="form-submit">
+              <span>Send Message</span>
+              <span class="material-icons-round">send</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-logo">RABAIL SYED<span class="logo-dot">.</span></p>
+      <p class="footer-copy">© 2026 Rabail Syed. Crafted with intention.</p>
+      <div class="footer-links">
+        <a href="https://linkedin.com/in/rabail-syed-78735534b" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <span class="material-icons-round">hub</span>
+        </a>
+        <a href="https://instagram.com/rabelsyed__" target="_blank" rel="noopener" aria-label="Instagram">
+          <span class="material-icons-round">photo_camera</span>
+        </a>
+        <a href="mailto:rabailsyed75@gmail.com" aria-label="Email">
+          <span class="material-icons-round">mail</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════ HIRE ME MODAL ═══════════════════ -->
+  <div class="modal-overlay" id="hireModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal"><span class="material-icons-round">close</span></button>
+
+      <div class="modal-grid">
+        <div class="modal-info">
+          <h3>Why Hire Me?</h3>
+          <ul class="modal-perks">
+            <li><span class="material-icons-round">auto_awesome</span> Premium & Minimalist UI/UX Architecture</li>
+            <li><span class="material-icons-round">code</span> Robust Front-End React/JS Development</li>
+            <li><span class="material-icons-round">animation</span> Seamless, High-End Animations</li>
+            <li><span class="material-icons-round">speed</span> Performance & SEO Optimized Delivery</li>
+          </ul>
+        </div>
+
+        <div class="modal-form-wrap">
+          <h3>Project Proposal</h3>
+          <form class="modal-form" id="hireForm">
+            <input type="hidden" name="access_key" value="03cc9fa7-5ee7-4d54-a99c-08da714e3aef">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+            <select name="budget" required>
+              <option value="" disabled selected>Estimated Budget</option>
+              <option value="<1k">
+                < $1,000</option>
+              <option value="1k-5k">$1,000 - $5,000</option>
+              <option value="5k+">$5,000+</option>
+            </select>
+            <textarea name="details" placeholder="Project Details" rows="4" required></textarea>
+            <button type="submit" class="btn-primary btn-full">
+              <span>Send Proposal</span>
+              <span class="material-icons-round">send</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
